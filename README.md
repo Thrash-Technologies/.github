@@ -10,7 +10,6 @@
 ![GPL 3.0](https://img.shields.io/badge/GPL--3.0-2d2d2d?style=for-the-badge&logo=gnu&logoColor=fed001)
 ![BYOK](https://img.shields.io/badge/BYOK-fed001?style=for-the-badge&logoColor=1a1a00)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-2d2d2d?style=for-the-badge&logo=githubpages&logoColor=fed001)
-![Made with](https://img.shields.io/badge/Made%20with-2d2d2d?style=for-the-badge&logoColor=fed001)
 
 ## About
 
