@@ -27,9 +27,9 @@ Applications are designed to run directly in the browser, minimize infrastructur
 
 ## Applications
 
-Projects will be listed here as they become available.
-
-> No public applications are currently listed.
+- **[CV Generator](https://thrash-technologies.github.io/CV-Generator/)** — Create an ATS-friendly PDF resume from JSON, or edit and preview it in your browser. [Source code](https://github.com/Thrash-Technologies/CV-Generator)
+- **[README Generator](https://thrash-technologies.github.io/Readme-Generator/)** — Build a badge-styled GitHub README from JSON with a live browser editor and preview. [Source code](https://github.com/Thrash-Technologies/Readme-Generator)
+- **[Email Sender](https://thrash-technologies.github.io/Email-Sender/)** — Send single or bulk emails using your own Resend API key. [Source code](https://github.com/Thrash-Technologies/Email-Sender)
 
 ## Technology
 
