@@ -48,6 +48,7 @@ thrash-tech/                 # Organization
 ├── .github/                 # Organization profile
 ├── projects/                # Future project references
 └── README.md                # Organization overview
+```
 
 ## Connect
 
