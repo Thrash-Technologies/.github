@@ -1,6 +1,6 @@
 <div align="left">
 
-# τ Thrash Tech
+# Thrash Tech
 
 **Independent open-source software — small tools, local processing, and user-owned API access.**
 
@@ -52,4 +52,4 @@ thrash-tech/                 # Organization
 
 ## Support
 
-[![Ko-fi](https://img.shields.io/badge/Support%20Thrash%20Tech-fed001?style=for-the-badge&logo=kofi&logoColor=1a1a00)](https://ko-fi.com/thrashtech)
+[![Ko-fi](https://img.shields.io/badge/Support%20Thrash%20Technologies-fed001?style=for-the-badge&logo=kofi&logoColor=1a1a00)](https://ko-fi.com/thrashtech)
