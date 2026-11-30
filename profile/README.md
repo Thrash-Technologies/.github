@@ -1,6 +1,6 @@
 <div align="left">
 
-# Thrash Tech
+# Thrash Technologies
 
 **Independent open-source software — small tools, local processing, and user-owned API access.**
 
