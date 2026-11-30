@@ -53,5 +53,4 @@ thrash-tech/                 # Organization
 ## Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-2d2d2d?style=for-the-badge&logo=github&logoColor=fed001)](https://github.com/thrash-tech)
-
 [![Ko-fi](https://img.shields.io/badge/Support%20Thrash%20Tech-fed001?style=for-the-badge&logo=kofi&logoColor=1a1a00)](https://ko-fi.com/thrashtech)
