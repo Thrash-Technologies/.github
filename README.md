@@ -16,6 +16,28 @@ Thrash Tech is an independent open-source software organization building small, 
 
 Many tools process files directly in the browser. When a project connects to an external service, it is designed to use the user's own credentials where applicable. Hosting, technology, and license details vary by project; see each repository for specifics.
 
+## Preview
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Official-Website/main/docs/preview.png" width="48%" alt="Official website — homepage hero">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/CV-Generator/main/docs/preview-1.png" width="48%" alt="CV Generator — generated A4 page">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Readme-Generator/main/docs/web-editor.png" width="48%" alt="README Generator — live editor and preview">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Email-Sender/main/preview-settings.png" width="48%" alt="Email Sender — settings with browser-stored credentials">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Thrash-Archives/main/assets/preview-extract.svg" width="48%" alt="Thrash Archive Tools — ZIP extractor">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Thrash-PDF/main/assets/preview-merge.png" width="48%" alt="Thrash PDF — merge panel">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Thrash-Images/main/README-preview-converter.svg" width="48%" alt="Thrash Image Tools — format converter">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Thrash-Videos/main/preview/compressor.png" width="48%" alt="Thrash Video Tools — compressor">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Thrash-Technologies/Thrash-Audios/main/assets/screenshots/01-home.png" width="48%" alt="Thrash Audio Tools — home screen">
+</p>
+
 ## Projects
 
 - **[Official Website](https://thrash-technologies.github.io/Official-Website/)** — The organization's homepage and guide to its open-source projects. [Source code](https://github.com/Thrash-Technologies/Official-Website)
