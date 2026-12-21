@@ -14,7 +14,7 @@
 
 Thrash Tech is an independent open-source software organization building small, practical applications. The projects include browser-based tools for documents and media, generators for personal and developer workflows, and an official organization website.
 
-Many tools process files directly in the browser. When a project connects to an external service, it is designed to use the user's own credentials where applicable. Hosting, technology, and license details vary by project; see each repository for specifics.
+The browser tools process files on your device rather than uploading them. Several cache their assets for offline use and support batch processing for multiple files at once. When a project connects to an external service, it is designed to use the user's own credentials where applicable. Hosting, technology, and license details vary by project; see each repository for specifics.
 
 ## Preview
 
@@ -44,19 +44,23 @@ Many tools process files directly in the browser. When a project connects to an 
 - **[CV Generator](https://thrash-technologies.github.io/CV-Generator/)** — Create a CV, resume, or portfolio PDF from JSON, with selectable text and active links. [Source code](https://github.com/Thrash-Technologies/CV-Generator)
 - **[README Generator](https://thrash-technologies.github.io/Readme-Generator/)** — Generate a badge-styled GitHub README from JSON using a web editor or CLI. [Source code](https://github.com/Thrash-Technologies/Readme-Generator)
 - **[Email Sender](https://thrash-technologies.github.io/Email-Sender/)** — Send single or bulk emails from a static site using your own Resend API key. [Source code](https://github.com/Thrash-Technologies/Email-Sender)
-- **[Thrash Archive Tools](https://thrash-technologies.github.io/Thrash-Archives/)** — Create, extract, and inspect ZIP, TAR, GZIP, RAR, and 7z archives in your browser. [Source code](https://github.com/Thrash-Technologies/Thrash-Archives)
-- **[Thrash PDF](https://thrash-technologies.github.io/Thrash-PDF/)** — Merge, split, compress, rotate, organize, and edit PDFs, plus convert between PDFs and images. [Source code](https://github.com/Thrash-Technologies/Thrash-PDF)
-- **[Thrash Image Tools](https://thrash-technologies.github.io/Thrash-Images/)** — Convert, resize, crop, rotate, and flip images, or generate favicon assets. [Source code](https://github.com/Thrash-Technologies/Thrash-Images)
+- **[Thrash Archive Tools](https://thrash-technologies.github.io/Thrash-Archives/)** — Create, extract, and inspect ZIP, TAR, GZIP, RAR, and 7z archives in your browser, with batch ZIP/TAR extraction and multi-file GZIP compression. [Source code](https://github.com/Thrash-Technologies/Thrash-Archives)
+- **[Thrash PDF](https://thrash-technologies.github.io/Thrash-PDF/)** — Merge, split, compress, rotate, organize, watermark, and number PDF pages, edit metadata, and convert between PDFs and images — with batch actions for several files. [Source code](https://github.com/Thrash-Technologies/Thrash-PDF)
+- **[Thrash Image Tools](https://thrash-technologies.github.io/Thrash-Images/)** — Convert, resize, crop, rotate, and flip images, with batch resize and rotate/flip, or generate favicon assets. [Source code](https://github.com/Thrash-Technologies/Thrash-Images)
 - **[Thrash Video Tools](https://thrash-technologies.github.io/Thrash-Videos/)** — Compress and trim video, create GIFs, extract audio, and export frames. [Source code](https://github.com/Thrash-Technologies/Thrash-Videos)
-- **[Thrash Audio Tools](https://thrash-technologies.github.io/Thrash-Audios/)** — Visualize, trim, convert, adjust volume, and merge audio files. [Source code](https://github.com/Thrash-Technologies/Thrash-Audios)
+- **[Thrash Audio Tools](https://thrash-technologies.github.io/Thrash-Audios/)** — Visualize, trim, convert, adjust volume, merge, and edit metadata for audio files, including converting the whole loaded queue at once. [Source code](https://github.com/Thrash-Technologies/Thrash-Audios)
 
 ## How we build
 
 - **Local-first where practical:** Browser-based file tools process files on your device rather than uploading them.
+- **Offline-ready:** Many browser tools cache their assets after the first visit so they keep working without a connection.
+- **Batch-friendly:** Many tools accept several files at once, keep per-file options, and return a ZIP or individual downloads.
 - **User-owned integrations:** Projects that call external services can use your own API credentials.
 - **Open source:** Each repository documents its own license and implementation details.
 - **Lightweight delivery:** Projects use browser technologies and static hosting where it fits.
 
 ## Support
+
+Found a bug or have an idea? Open an issue in the matching repository. Every project tracks its own issues, pull requests, and releases.
 
 [![Ko-fi](https://img.shields.io/badge/Support%20Thrash%20Technologies-fed001?style=for-the-badge&logo=kofi&logoColor=1a1a00)](https://ko-fi.com/thrashtech)
