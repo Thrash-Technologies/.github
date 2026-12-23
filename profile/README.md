@@ -33,13 +33,13 @@ Open an app and start working. The PDF, archive, image, video and audio tools pr
 <td width="50%" valign="top">
 <a href="https://thrash-technologies.github.io/Thrash-Images/"><img src="https://raw.githubusercontent.com/Thrash-Technologies/.github/main/profile/images/images.png" width="100%" alt="Thrash Image Tools screenshot"></a>
 <h3>Thrash Image Tools</h3>
-<p>Convert, resize, crop, rotate and flip images, or make a complete favicon package.</p>
+<p>Convert, resize, crop, rotate and flip images, or make a complete favicon package. Works offline.</p>
 <p><a href="https://thrash-technologies.github.io/Thrash-Images/"><b>Open app</b></a> · <a href="https://github.com/Thrash-Technologies/Thrash-Images">Source code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://thrash-technologies.github.io/Thrash-Videos/"><img src="https://raw.githubusercontent.com/Thrash-Technologies/.github/main/profile/images/videos.png" width="100%" alt="Thrash Video Tools screenshot"></a>
 <h3>Thrash Video Tools</h3>
-<p>Compress and trim videos, make GIFs, extract the audio or save frames as images.</p>
+<p>Compress and trim videos, make GIFs, extract the audio or save frames as images. Works offline once a tool has run.</p>
 <p><a href="https://thrash-technologies.github.io/Thrash-Videos/"><b>Open app</b></a> · <a href="https://github.com/Thrash-Technologies/Thrash-Videos">Source code</a></p>
 </td>
 </tr>
@@ -47,13 +47,13 @@ Open an app and start working. The PDF, archive, image, video and audio tools pr
 <td width="50%" valign="top">
 <a href="https://thrash-technologies.github.io/Thrash-Audios/"><img src="https://raw.githubusercontent.com/Thrash-Technologies/.github/main/profile/images/audios.png" width="100%" alt="Thrash Audio Tools screenshot"></a>
 <h3>Thrash Audio Tools</h3>
-<p>Trim, convert, merge and adjust the volume of audio files, and edit MP3 tags.</p>
+<p>Trim, convert, merge and adjust the volume of audio files, and edit MP3 tags. Works offline once a conversion has run.</p>
 <p><a href="https://thrash-technologies.github.io/Thrash-Audios/"><b>Open app</b></a> · <a href="https://github.com/Thrash-Technologies/Thrash-Audios">Source code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://thrash-technologies.github.io/CV-Generator/"><img src="https://raw.githubusercontent.com/Thrash-Technologies/.github/main/profile/images/cv.png" width="100%" alt="CV Generator screenshot"></a>
 <h3>CV Generator</h3>
-<p>Fill in a form and save a CV, resume or portfolio as an A4 PDF with selectable text.</p>
+<p>Fill in a form and save a CV, resume or portfolio as an A4 PDF with selectable text. With undo.</p>
 <p><a href="https://thrash-technologies.github.io/CV-Generator/"><b>Open app</b></a> · <a href="https://github.com/Thrash-Technologies/CV-Generator">Source code</a></p>
 </td>
 </tr>
@@ -61,7 +61,7 @@ Open an app and start working. The PDF, archive, image, video and audio tools pr
 <td width="50%" valign="top">
 <a href="https://thrash-technologies.github.io/Readme-Generator/"><img src="https://raw.githubusercontent.com/Thrash-Technologies/.github/main/profile/images/readme.png" width="100%" alt="README Generator screenshot"></a>
 <h3>README Generator</h3>
-<p>Build a GitHub README with badges, tables and galleries from a form, with a live preview.</p>
+<p>Build a GitHub README with badges, tables and galleries from a form, with a live preview and undo.</p>
 <p><a href="https://thrash-technologies.github.io/Readme-Generator/"><b>Open app</b></a> · <a href="https://github.com/Thrash-Technologies/Readme-Generator">Source code</a></p>
 </td>
 <td width="50%" valign="top">
